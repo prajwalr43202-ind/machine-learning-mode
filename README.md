@@ -21,15 +21,23 @@ Welcome to my repository containing the dataset, exploratory data analysis, pred
 
 ## 📁 Repository Structure
 
-├── ProblemStatement.docx         # Hackathon constraints, goals, and prompt details
-├── README.md                     # Repository documentation
-├── app.html                      # UI dashboard prototype for presentation
-├── eda.png                       # Data distributions and correlation charts
-├── evaluation_dashboard.png      # Precision-Recall curves and confusion matrix charts
-├── hackathon_dataset.csv         # Core structural dataset provided for the challenge
-├── high_value_purchase.ipynb     # Main workspace notebook (EDA, training, validation)
-├── model_report.txt              # Performance matrix summary (Accuracy, F1-Score)
-└── predictions.csv               # Final output probabilities generated against testing data
+├── ProblemStatement.docx          (Hackathon constraints, goals, and prompt details)
+
+├── README.md                      (Repository documentation)
+
+├── app.html                       (UI dashboard prototype for presentation)
+
+├── eda.png                        (Data distributions and correlation charts)
+ 
+├── evaluation_dashboard.png      (Precision-Recall curves and confusion matrix charts)
+
+├── hackathon_dataset.csv         (Core structural dataset provided for the challenge)
+
+├── high_value_purchase.ipynb     (Main workspace notebook (EDA, training, validation)
+
+├── model_report.txt              (Performance matrix summary (Accuracy, F1-Score)
+
+└── predictions.csv               (Final output probabilities generated against testing data_
 
 ## 🚀 Getting Started
 
